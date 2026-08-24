@@ -1,3 +1,46 @@
+![Uploading Screenshot 2026-08-24 212137.png…]()
+<img width="1153" height="1198" alt="Screenshot 2026-08-24 212055" src="https://github.com/user-attachments/assets/e3384d2f-a649-45f1-a694-48b77173d036" />
+<img width="1153" height="1198" alt="Screenshot 2026-08-24 210330" src="https://github.com/user-attachments/assets/18a0fb85-4163-4370-b0c2-b2b89d41c066" />
+<img width="1150" height="1198" alt="Screenshot 2026-08-24 210235" src="https://github.com/user-attachments/assets/a399c77d-91e2-4ca2-a45e-dd95281b68a3" />
+<img width="1148" height="1196" alt="Screenshot 2026-08-24 205516" src="https://github.com/user-attachments/assets/3bf8b4c1-991d-4373-b7c6-e4b159879b40" />
+<img width="1145" height="1198" alt="Screenshot 2026-08-24 210109" src="https://github.com/user-attachments/assets/6f42c755-ab5d-44d5-bb9f-870983d129ef" />
+<img width="1155" height="1198" alt="Screenshot 2026-08-24 204812" src="https://github.com/user-attachments/assets/4a87fa9e-17ca-4057-8be9-d44d98d72e3f" />
+<img width="1151" height="1197" alt="Screenshot 2026-08-24 204749" src="https://github.com/user-attachments/assets/459d3e98-bf60-4da8-bfbe-6bd7a4ec911d" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # ClimateHub API
 
 ClimateHub API adalah contoh SaaS (Software as a Service) penyedia data cuaca. Aplikasi lain dapat mengambil data melalui REST API menggunakan API Key. Dashboard/akun menggunakan JWT.
